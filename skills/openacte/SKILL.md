@@ -171,7 +171,7 @@ Job queues: the heavy queue and its lanes (quick, medium, dotfiles, heavy, heavy
 
 ### actrepo (cli)
 
-Manages git repositories by reusing what exists: scaffolding, checking, renaming, workspaces, pull requests, install. Does not carry the stack verbs docker, db and redis (actstack) nor multi-step forge workflows (actautoma).
+Manages git repositories by reusing what exists: scaffolding, checking, renaming, workspaces, install. A wrapper and an API over actautoma: every automated workflow (ship, merge, clean up, conflicts, pins, release chains) lives in actautoma. Does not carry the stack verbs docker, db and redis (actstack).
 
 - repository: https://github.com/grosjeanbaptiste/actrepo
 - binary: `actrepo`
