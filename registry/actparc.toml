@@ -3,7 +3,7 @@ directory = "actparc"
 repository = "https://github.com/grosjeanbaptiste/actparc"
 kind = "cli"
 binary = "actparc"
-role = "Inventory of the fleet: which machines, volumes, servers and packages exist and what each storage volume holds (indexed by UUID). Records and reads that state; it does not operate servers (actserve) nor install software (actinstall)."
+role = "The index of every file and folder of the user and of where each one lives: local volumes (by UUID), removable disks, cloud storages and replicated folders (ADR 0002). Keeps the index and answers from it, also while a disk is unplugged; actos reads the disks for it. Does not operate servers (actserve), configure machines (actconf) nor install software (actinstall)."
 readme = "actparc/README.md"
 usage = [
   "actparc packages",

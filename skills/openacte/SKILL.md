@@ -47,7 +47,7 @@ Orchestrator of the media and download stack (arr applications, torrent clients,
 
 ### actconf (cli)
 
-Configuration of a machine and its fleet, extracted from dotfiles slice by slice. Today it only lists the Stow packages of a machine. The inventory of what exists (volumes, servers) is actparc.
+Configuration of a machine and its fleet, extracted from dotfiles slice by slice. Today it only lists the Stow packages of a machine. The index of every file of the user and where it lives is actparc.
 
 - repository: https://github.com/grosjeanbaptiste/actconf
 - binary: `actconf`
@@ -151,7 +151,7 @@ One app to administer the local machine: hardware components, inputs and outputs
 
 ### actparc (cli)
 
-Inventory of the fleet: which machines, volumes, servers and packages exist and what each storage volume holds (indexed by UUID). Records and reads that state; it does not operate servers (actserve) nor install software (actinstall).
+The index of every file and folder of the user and of where each one lives: local volumes (by UUID), removable disks, cloud storages and replicated folders (ADR 0002). Keeps the index and answers from it, also while a disk is unplugged; actos reads the disks for it. Does not operate servers (actserve), configure machines (actconf) nor install software (actinstall).
 
 - repository: https://github.com/grosjeanbaptiste/actparc
 - binary: `actparc`

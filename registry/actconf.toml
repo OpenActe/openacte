@@ -3,7 +3,7 @@ directory = "actconf"
 repository = "https://github.com/grosjeanbaptiste/actconf"
 kind = "cli"
 binary = "actconf"
-role = "Configuration of a machine and its fleet, extracted from dotfiles slice by slice. Today it only lists the Stow packages of a machine. The inventory of what exists (volumes, servers) is actparc."
+role = "Configuration of a machine and its fleet, extracted from dotfiles slice by slice. Today it only lists the Stow packages of a machine. The index of every file of the user and where it lives is actparc."
 readme = "actconf/README.md"
 usage = [
   "actconf packages",
