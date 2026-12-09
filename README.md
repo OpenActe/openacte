@@ -166,7 +166,7 @@ lines. The format is in [`registry/README.md`](registry/README.md).
 | [`actedu`](registry/actedu.toml) | service | Cartographie unifiée des cursus d'enseignement supérieur et du graphe des savoirs académiq |
 | [`actempo`](registry/actempo.toml) | cli | Scheduler of acts for agentic sessions: given acts (units of agent work with dependencies, |
 | [`baba`](registry/baba.toml) | cli | A shell-like CLI you talk to in (controlled) English, powered by pure symbolic AI, with no |
-| [`acteag`](registry/acteag.toml) | workspace | A purely algorithmic, domain-agnostic framework for benchmarking Retrieval-Augmented Gener |
+| [`acteag`](registry/acteag.toml) | workspace | Deterministic any-to-any transformer (ADR 0005), no LLM and no vector store: answers a que |
 | [`actesskey`](registry/actesskey.toml) | cli | Secrets, keys and passwords of the machine, in one place. It is replacing the secret handling |
 | [`actindexer`](registry/actindexer.toml) | service | Index of external data sources and of chosen books and software packages, one TOML file pe |
 | [`actessh`](registry/actessh.toml) | library | SSH client. Keys and passwords come from actesskey. |
