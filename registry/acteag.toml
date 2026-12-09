@@ -3,5 +3,15 @@ directory = "acteag"
 repository = "https://github.com/grosjeanbaptiste/acteag"
 kind = "workspace"
 binary = "acteag"
-role = "A purely algorithmic, domain-agnostic framework for benchmarking Retrieval-Augmented Generation pipelines, organized around a taxonomy of interchangeable components. Every pipeline stage and every evaluation metric is one algorithm among a family, selected by label and swappable without touching the rest. Limits not documented in its README."
+role = "Deterministic any-to-any transformer (ADR 0005), no LLM and no vector store: answers a question from files, URLs, a crawled docs site or a package's docs, citing its sources; extracts tables from documents (one row per entity, the documents vote), scrapes pages into records, ranks alternatives on several criteria, and benchmarks its own pipelines (lab). The web research of this machine goes through it. Limits: it has no search engine (the URL comes first from actindexer); a page behind a login or built by script is not read; the HTTP API does not read tables."
 readme = "acteag/README.md"
+usage = [
+  "acteag \"<question>\" --from <file|dir|url>... [--format json] [--cite papis|bibtex]",
+  "acteag \"<question>\" --crawl <url> --depth 2",
+  "acteag \"<question>\" --docs <eco>:<name>",
+  "acteag extract --spec <file> --from <src>... [--format sql|csv|json|compare] [--out <file> | --pack <dir>] [--min-attested <n>]",
+  "acteag scrape --spec <file|name>... [--start <url>]... [--out <file>]",
+  "acteag decide --method <label> --data <table.csv> --criteria <file>",
+  "acteag pack verify <dir>",
+  "acteag lab help",
+]

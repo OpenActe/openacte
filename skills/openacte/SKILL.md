@@ -326,10 +326,18 @@ Technology stack of a project: databases, containers and the services around the
 
 ### acteag (workspace)
 
-A purely algorithmic, domain-agnostic framework for benchmarking Retrieval-Augmented Generation pipelines, organized around a taxonomy of interchangeable components. Every pipeline stage and every evaluation metric is one algorithm among a family, selected by label and swappable without touching the rest. Limits not documented in its README.
+Deterministic any-to-any transformer (ADR 0005), no LLM and no vector store: answers a question from files, URLs, a crawled docs site or a package's docs, citing its sources; extracts tables from documents (one row per entity, the documents vote), scrapes pages into records, ranks alternatives on several criteria, and benchmarks its own pipelines (lab). The web research of this machine goes through it. Limits: it has no search engine (the URL comes first from actindexer); a page behind a login or built by script is not read; the HTTP API does not read tables.
 
 - repository: https://github.com/grosjeanbaptiste/acteag
 - binary: `acteag`
+- usage: `acteag "<question>" --from <file|dir|url>... [--format json] [--cite papis|bibtex]`
+- usage: `acteag "<question>" --crawl <url> --depth 2`
+- usage: `acteag "<question>" --docs <eco>:<name>`
+- usage: `acteag extract --spec <file> --from <src>... [--format sql|csv|json|compare] [--out <file> | --pack <dir>] [--min-attested <n>]`
+- usage: `acteag scrape --spec <file|name>... [--start <url>]... [--out <file>]`
+- usage: `acteag decide --method <label> --data <table.csv> --criteria <file>`
+- usage: `acteag pack verify <dir>`
+- usage: `acteag lab help`
 - directory: `acteag`
 
 ### actrack (workspace)
