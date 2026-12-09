@@ -47,7 +47,7 @@ Orchestrator of the media and download stack (arr applications, torrent clients,
 
 ### actconf (cli)
 
-Configuration of a machine and its fleet, extracted from dotfiles slice by slice. Today it only lists the Stow packages of a machine. The index of every file of the user and where it lives is actparc.
+Every configuration file of the user's apps and systems (settings, preferences, dotfiles), kept in one state repository and applied to each machine. Extracted from dotfiles slice by slice; today it lists and syncs the Stow packages of a machine. The index of every file and folder and of where it is stored is actparc.
 
 - repository: https://github.com/grosjeanbaptiste/actconf
 - binary: `actconf`
