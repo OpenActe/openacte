@@ -26,10 +26,11 @@ hand; change the registry and regenerate.
 
 ### actautoma (cli)
 
-Workflows that chain several git and gh verbs, plus the gh adapter: ship (push, pull request, optional gate, merge; never merges acteble_api or melos_apps) and rename-repo (uses actpath). Adaptive resolution of the situation is its stated direction (ROADMAP). Does not hold the single verbs on a repository, commit, push, pull, branches, worktrees, pull requests (actrepo), nor run gates itself (actcdi).
+Workflows that chain several git and gh verbs, plus the gh adapter: ship (push, pull request, optional gate, merge; never merges acteble_api or melos_apps) rename-repo (uses actpath), and version (moves the version of a pubspec.yaml or Cargo.toml by the Conventional Commits since it was set; first port of the 2026-12-09 rule that Makefile targets become generic Rust). Adaptive resolution of the situation is its stated direction (ROADMAP). Does not hold the single verbs on a repository, commit, push, pull, branches, worktrees, pull requests (actrepo), nor run gates itself (actcdi).
 
 - repository: https://github.com/grosjeanbaptiste/actautoma
 - binary: `actautoma`
+- usage: `actautoma version [--file MANIFEST] [--dry-run]`
 - usage: `actautoma rename-repo OWNER/OLD NEW [--dir OLD_DIR] [--root DIR]... [--children DIR]... [--registry FILE] [--bin-dir DIR] [--into DIR] [--local-only] [--dry-run]`
 - directory: `actautoma`
 
