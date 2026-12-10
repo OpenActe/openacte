@@ -57,7 +57,7 @@ Every configuration file of the user's apps and systems (settings, preferences, 
 
 ### actempo (cli)
 
-Scheduler of acts for agentic sessions: given acts (dependencies, priority, deadline, release time, allowed providers, token cost) and sessions, returns a plan saying which act runs on which session and when, and which acts could not be placed and why. Secondary: a slot-based agenda schedule. Does not execute the acts (actserve, actqueue) nor measure token budgets (actusext).
+Estimates and plans (ADR-0002, owner 2026-12-10): the duration, size and cost of a task, from the facts actqueue and actusext record, and the plan of what runs when (roadmap items of the week included, moving from actusext plan). Scheduler of acts for agentic sessions: given acts (dependencies, priority, deadline, release time, allowed providers, token cost) and sessions, returns a plan saying which act runs on which session and when, and which acts could not be placed and why. Secondary: a slot-based agenda schedule. Does not execute the acts (actserve, actqueue) nor measure token use or budgets (actusext).
 
 - repository: https://github.com/grosjeanbaptiste/actempo
 - binary: `actempo`
@@ -204,7 +204,7 @@ LaTeX engine: finds the main .tex file and runs pdflatex, biber and makeglossari
 
 ### actusext (cli)
 
-Usage of every coding agent (Claude Code, Codex, Gemini, OpenCode and the others), read from their logs: limits and pace, tokens, cost, who served a request lately, the forecast of the week, and a plan that fits it. Replaces the dotfiles usage forecast and usage plan scripts. Does not render the shell prompt line (actlimit).
+Usage of every coding agent (Claude Code, Codex, Gemini, OpenCode and the others), read from their logs: limits and pace, tokens, cost, who served a request lately, the forecast of the budget left in the week. Replaces the dotfiles usage forecast and usage plan scripts. Does not estimate or plan tasks (actempo, ADR-0002 there; actusext plan moves to it) nor render the shell prompt line (actlimit).
 
 - repository: https://github.com/grosjeanbaptiste/actusext
 - binary: `actusext`
