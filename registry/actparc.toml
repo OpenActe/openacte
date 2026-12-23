@@ -6,7 +6,11 @@ binary = "actparc"
 role = "The index of every file and folder of the user and of where each one lives: local volumes (by UUID), removable disks, cloud storages and replicated folders (ADR 0002). Keeps the index and answers from it, also while a disk is unplugged; actos reads the disks for it. Does not operate servers (actserve), configure machines (actconf) nor install software (actinstall)."
 readme = "actparc/README.md"
 usage = [
-  "actparc packages",
-  "actparc scan PATH...",
-  "actparc scan --all",
+  "actparc scan PATH... | --all | --md5",
+  "actparc find PATTERN",
+  "actparc status",
+  "actparc ledger [--budget SECONDS] | history LINE | prune --keep N",
+  "actparc volume NAME",
+  "actparc where FOLDER",
+  "actparc move OLD NEW",
 ]
