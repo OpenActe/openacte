@@ -156,9 +156,13 @@ The index of every file and folder of the user and of where each one lives: loca
 
 - repository: https://github.com/grosjeanbaptiste/actparc
 - binary: `actparc`
-- usage: `actparc packages`
-- usage: `actparc scan PATH...`
-- usage: `actparc scan --all`
+- usage: `actparc scan PATH... | --all | --md5`
+- usage: `actparc find PATTERN`
+- usage: `actparc status`
+- usage: `actparc ledger [--budget SECONDS] | history LINE | prune --keep N`
+- usage: `actparc volume NAME`
+- usage: `actparc where FOLDER`
+- usage: `actparc move OLD NEW`
 - directory: `actparc`
 
 ### actqueue (cli)
